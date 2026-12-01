@@ -1,5 +1,5 @@
  timeout-minutes: 60
-    runs-on: runs-on: windows-latest
+    runs-on: windows-latest
 
     steps:
       - name: Checkout repository
